@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сайт - оформить заказ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Заказать</a></li>
+		  <li class="nav-item"><a class="nav-link" > </a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5 pt-5">
+    <h1 class="mb-4">Оформление заказа</h1>
+    
+    <form action="https://formspree.io/f/xanywjwa" method="POST" class="needs-validation" novalidate>
+      <div class="mb-3">
+        <label class="form-label">Ваше имя</label>
+        <input type="text" name="client_name" class="form-control" value="Человек" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Телефон</label>
+        <input type="text" name="phone" class="form-control" value="+76543210123" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Название наушников</label>
+        <input type="text" name="plant_name" class="form-control" value="DEFENDER" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Мин. частота, Гц</label>
+        <input type="number" name="quantity" min="1" value="20" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+		  <label class="form-label"><strong>Способ доставки</strong></label><br>
+		  <div class="form-check form-check-inline">
+			<input class="form-check-input" type="radio" name="delivery" value="Самовывоз" id="delivery1" checked required>
+			<label class="form-check-label" for="delivery1">Самовывоз</label>
+		  </div>
+		  <div class="form-check form-check-inline">
+			<input class="form-check-input" type="radio" name="delivery" value="Курьер" id="delivery2">
+			<label class="form-check-label" for="delivery2">Курьер</label>
+		  </div>
+		</div>
+
+      <button type="submit" class="btn btn-success btn-lg">Отправить заказ</button>
+    </form>
+  </div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
